@@ -1,5 +1,5 @@
 # Overview
-The Report Manager is responsible fpr delivering the chungverify progress and result back to the user. There are two different types: The "Log Generator" builds a progress report of the chunkverify job. The "Report Generator" builds a summary report after the chunkverify job has finished.
+The Report Manager is responsible for delivering the chunkverify progress and result back to the user. There are two different types: The "Log Generator" builds a singlie-line progress report of the chunkverify job. The "Report Generator" builds a multi-line summary report after the chunkverify job has finished.
 
 # API functions
 ### replaceLogGenerator
@@ -12,11 +12,11 @@ Replace the default report generator with a custom one.
 
 ### buildProgressInfo
     public String buildProgressInfo(ChunkInfoWorld chunkInfoWorld)
-Get a progress report. The intend is to to call this report periodically and print it out to the console.
+Get a progress info. The intend is to call this report periodically and print it out to the console.
 
 ### logFinishInfo
     public String logFinishInfo(ChunkInfoWorld chunkInfoWorld)
-Get a finish report. The intend is to to call this once after the job has finished and print it out to the console.
+Get a finish info. The intend is to call this once after the job has finished and print it out to the console.
 
 ### generateReport
     public List<String> generateReport(ChunkInfoWorld chunkInfoWorld)
