@@ -14,6 +14,7 @@
 > * [[Job Manager]]
 * [[Events]]
 * [[Advanced Topics]]
+> * [[Steps]]
 > * [[ChunkInfoWorld]]
 > * [[Java examples]]
 * [[Final Remarks]]
