@@ -1,4 +1,4 @@
-The purpose of this plugin is to command Minecraft to load each chunk. In most cases Minecraft detects any error during loading and tries to fix them. This plugin dos not perform chunk fixes on its own, it only triggers the Minecraft server to do so.
+The purpose of this plugin is to command Minecraft to load each existing chunk. In most cases Minecraft detects any error during loading and tries to fix them. This plugin dos not perform chunk fixes on its own, it only triggers the Minecraft server to do so.
 
 To achieve this, ChunkVerify builds a list of used chunks and load them. The difficulty is to detect all needed chunks and to load them sequentially without overhelming the Minecraft server.
 
