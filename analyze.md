@@ -13,9 +13,13 @@ The "scan" builds the list of chunks which must be analyzed in a later phase. Pl
 _Default: 5_
 
 The Minecraft main loop is a single threaded process. So a running chunkverify slows down the rest of the minecraft server. To prevent a bad game experience for the players, you can slow down the chunkverify. The "scan" phase reads the world to detect the generated chunks without loading them. This parameter defines how fast this scan will perform, and is only used if the scanMethod is "crawl" or "fill". It's safe to run the scan at maximum speed in most circumstances.
-* 1: Executes one Batch each 20 ticks
-* 2: Execures one baoch 
-* 
+* 1: Executes one batch each 20 ticks
+* 2: Executes one batch each 10 ticks
+* 3: Executes one batch each 5 ticks
+* 4: Executes one batch each 2 ticks
+* 5: Executes one batch each  tick
+
+One tick is 1/20 second.
 
 ## analyzeSpeed
      analyzeSpeed: 1|2|3|4|5
