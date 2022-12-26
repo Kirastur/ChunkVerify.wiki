@@ -1,5 +1,5 @@
 # Overview
-This object represejts a chunkverify job. You must execurte the chunkverify with the API functions "performVerify" or "addJobToQueue". All statistic counters are readable during and after the chunkverify process. To generate an instance of this object, you wold normally user the API-function "createChunkInfoWorld".
+This object represents a chunkverify job. You must execute the chunkverify with the API functions "performVerify" or "addJobToQueue". All statistic counters are readable during and after the chunkverify process. To generate an instance of this object, you would normally use the API-function "createChunkInfoWorld".
 
 ### ChunkInfoWorld
     public ChunkInfoWorld(Plugin plugin, World world, ConfigSection configSection)
@@ -11,11 +11,11 @@ Get the world this ChunkInfoWorld is for.
 
 ### getConfigSection()
     public ConfigSection getConfigSection()
-Get the configuration thos ChunkInfoWorld-Object is running with.
+Get the configuration this ChunkInfoWorld-Object is running with.
 
 ### isRunning
     public boolean isRunning()
-Check if the check is currently running (this means the phase is SCANNING, FILLING, CALCULATING or ANALYZING)
+Check if this job is currently running (this means the phase is SCANNING, FILLING, CALCULATING or ANALYZING)
 
 ### getPhase
     public ChunkInfoPhase getPhase()
@@ -43,7 +43,7 @@ Number of chunks the job has scanned so far.
 
 ### generatedCount
     public int generatedCount()
-Number of chunks the Minecraft server has generated during analyze. This may be zero if the Minecraft server did not report them.
+Number of chunks the Minecraft server has generated during analyzis. This may be zero if the Minecraft server did not report them.
 
 ### analyzedCount
     public int analyzedCount()
@@ -61,15 +61,18 @@ Number of chunks the job has identified as "new" during "fill"-scan.
     public int size()
 Size of the chunks in the object's list
 
-public List<ChunkInfoElement> getChunkInfoElements() {
-public List<ChunkInfoElement> getChunkInfoElements() {
+### getChunkInfoElements
+    public List<ChunkInfoElement> getChunkInfoElements()
+Get a list of all chunnk objects this job is handling. This list was filled in the scan-phase and processed during the analyse-phase.
 
-public int getFrameSize() {
-public int getFrameSize() {
+### getFrameSize
+    public int getFrameSize()
+Get the frame-size for inside-detection after "crawl"-scan.
 
-public ChunkInfoElement findChunkInfoElement(int chunkX, int chunkZ) {
-public ChunkInfoElement findChunkInfoElement(int chunkX, int chunkZ) {
+### findChunkInfoElement
+    public ChunkInfoElement findChunkInfoElement(int chunkX, int chunkZ)
+Get the chunk-object for the chunk witrh the given coordinates.
 
-public void cancel() {
-public void cancel() {
-
+### cancel()
+    public void cancel()
+Cancel the current job.
