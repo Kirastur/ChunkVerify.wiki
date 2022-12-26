@@ -5,3 +5,4 @@
 * [[Configuration]]
 > * [[Startup]]
 > * [[analyze]]
+* [[Scan Methods]]
