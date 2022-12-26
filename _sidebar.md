@@ -8,3 +8,4 @@
 * [[Business Logic]]
 * [[Scan Methods]]
 * [[API]]
+> ** [[Config Manager]]
