@@ -10,3 +10,4 @@
 * [[API]]
 > * [[Config Manager]]
 > * [[Report Manager]]
+> * [[ChunkInfo Manager]]
