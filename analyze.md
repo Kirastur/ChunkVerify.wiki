@@ -20,12 +20,28 @@ _Default: 5_
 
 This is the same as "scanSpeed", but for the "analyze" step. The analyse tries to load the chunk. The "analyse" is the second step in chunk verify. It commands minecraft to load all chunks which are identified as "generated" in the scan step. This parameter defines how fast the analyse will perform, and is only used for "Spigot" servers. PaperMC and derivates have a better chunk load mechanism, so we can adjust the analyse speed dynamically there.
 
+The default values for analyzeSpeed is failsave. You can increase the speed if you have a fast CPU. But if you load the chunks faster than the minecraft server can unload them, you will run into an "out of memory" exception. THIS CAN STOP YOUR MINECRAFT SERVER. So be carefull while tuning the speed options here.
 
+## scanBatchSize
+    scanBatchSize: Integer
+_Default: 10_
 
+The number of chunks which are scanned in one "scan" step. You can increase the number if you have a fast CPU. This does not affect the "analyze" step, while analyzing only one chunk is loaded per step.
 
+## lowHeapWaterMark
+    lowHeapWaterMark: Integer
+_Default: 100_
 
+To minimize the risk of a java "out of memory" exception, we only try to load chunks if there is ennough memory free. Below the given watermark the scan and analyse pauses. The value is given im MB .
 
+## fixedFrameSize
+    fixedFrameSize: Integer
+_Default: 0_
 
+If you load a chunk, the neighbour chunks are autmatically loaded as well. To avoid the generation of new chunks if you reach a border chunk, we must let a frame with only "indirect" tested chunks around the world. This frame is viewDistance+2, but you can set this to a fixed value if this dosn't fit. Comment this out or set this to "0" to use the automatic. 
 
+## logInterval
+    logInterval: Integer
+_Default: 1_
 
-Normally you mine or remove a block with left-click, and place a block with right-click. But for placing and removing eggs it's a better workflow to place eggs with left-click and remove them with right-click. So we suggest to swap button functionallity while in editor mode.
+Set the interval for printing intermediate status messages to the server console. The value is given in seconds. Set this to "0" to disable log output
