@@ -49,15 +49,17 @@ Number of chunks the Minecraft server has generated during analyze. This may be 
     public int analyzedCount()
 Number of chunks the job has analyzed so far.
 
+### insideCount
+    public int insideCount()
+Number of chunks the job has identified as "inside" during "crawl"-scan.
 
-public int insideCount() {
-public int insideCount() {
+### newChunkCount
+    public int newChunkCount()
+Number of chunks the job has identified as "new" during "fill"-scan.
 
-public int newChunkCount() {
-public int newChunkCount() {
-
-public int size() {
-public int size() {
+### size
+    public int size()
+Size of the chunks in the object's list
 
 public List<ChunkInfoElement> getChunkInfoElements() {
 public List<ChunkInfoElement> getChunkInfoElements() {
