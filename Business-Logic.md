@@ -2,7 +2,7 @@ The purpose of this plugin is to command Minecraft to load each existing chunk. 
 
 To achieve this, ChunkVerify builds a list of used chunks and load them. The difficulty is to detect all needed chunks and to load them sequentially without overhelming the Minecraft server.
 
-The ChunkVerify process has several steps. Not all steps are execured in all [[scan methods]].
+The ChunkVerify process has several steps. Not all steps are executed in all [[scan methods]].
 
 ### READY
 The chunkverify job was created and is ready to start. Perhaps it is waiting in the queue for another scan job to be finished.
