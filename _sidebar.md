@@ -12,4 +12,4 @@
 > * [[Report Manager]]
 > * [[ChunkInfo Manager]]
 > * [[Job Manager]]
-> * [[Events]]
+* [[Events]]
