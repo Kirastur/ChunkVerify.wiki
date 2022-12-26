@@ -15,6 +15,7 @@
 * [[Events]]
 * [[Advanced Topics]]
 > * [[Steps]]
+> * [[Analyze Algorithm]]
 > * [[ChunkInfoWorld]]
 > * [[Java examples]]
 * [[Final Remarks]]
