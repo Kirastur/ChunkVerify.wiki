@@ -5,11 +5,11 @@ This object represents a chunkverify job. You must execute the chunkverify with 
     public ChunkInfoWorld(Plugin plugin, World world, ConfigSection configSection)
 Constructor if you manually want to create a new ChunkInfoWorld-Object.
 
-### getWorld()
+### getWorld
     public World getWorld()
-Get the world this ChunkInfoWorld is for.
+Get the world this ChunkInfoWorld-object is for.
 
-### getConfigSection()
+### getConfigSection
     public ConfigSection getConfigSection()
 Get the configuration this ChunkInfoWorld-Object is running with.
 
@@ -63,7 +63,7 @@ Size of the chunks in the object's list
 
 ### getChunkInfoElements
     public List<ChunkInfoElement> getChunkInfoElements()
-Get a list of all chunnk objects this job is handling. This list was filled in the scan-phase and processed during the analyse-phase.
+Get a list of all chunk objects this job is handling. This list was filled in the scan-phase and processed during the analyse-phase.
 
 ### getFrameSize
     public int getFrameSize()
@@ -71,7 +71,7 @@ Get the frame-size for inside-detection after "crawl"-scan.
 
 ### findChunkInfoElement
     public ChunkInfoElement findChunkInfoElement(int chunkX, int chunkZ)
-Get the chunk-object for the chunk witrh the given coordinates.
+Get the chunk-object for the chunk with the given coordinates.
 
 ### cancel()
     public void cancel()
