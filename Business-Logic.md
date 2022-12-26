@@ -5,7 +5,7 @@ To achieve this, ChunkVerify builds a list of used chunks and load them. The dif
 The ChunkVerify process has several steps. Not all steps are executed in all [[scan methods]].
 
 ### READY
-The chunkverify job was created and is ready to start. Perhaps it is waiting in the queue for another scan job to be finished.
+The chunkverify job was created and is ready to start. Perhaps it is waiting in the queue for another chunkverify job to be finished.
 
 ### SCANNING
 The chunkverify is reading the world's metadata to build a list of generated chunks he must check later.
