@@ -5,4 +5,5 @@
 * [[Configuration]]
 > * [[Startup]]
 > * [[analyze]]
+* [[Business Logic]]
 * [[Scan Methods]]
