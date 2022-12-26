@@ -8,7 +8,7 @@ Returns "true" if there are any jobs in the list, "false" if not.
 
 ### getJobs()
     public List<ChunkInfoWorld> getJobs()
-Get the list of jobs. See "/chunkverify list" command
+Get the list of jobs. See `/chunkverify list` command.
 
 ### addJobToQueue
     public void addJobToQueue(ChunkInfoWorld chunkInfoWorld)
@@ -20,5 +20,5 @@ Same as "addJobToQueue", but with a "world" object as input. The "ChunkInfoWorld
 
 ### cancelAll()
     public void cancelAll()
-Cancel all running jobs. Use ChunkInfoWorld.cancel() if you want to cancel a specific job.
+Cancel all running jobs. Use `ChunkInfoWorld.cancel()` if you want to cancel a specific job.
 
