@@ -9,3 +9,4 @@
 * [[Scan Methods]]
 * [[API]]
 > * [[Config Manager]]
+> * [[Report Manager]]
