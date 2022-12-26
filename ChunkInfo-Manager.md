@@ -8,6 +8,6 @@ Generate a ChunkInfoWorld job for the given world. This object can later be used
 
 ### performVerify
     public void performVerify(ChunkInfoWorld chunkInfoWorld) throws ChunkVerifyException
-Perform a chunkverify for the given object ignoring thge job schedule. An exception is thrown if another job is already running.
+Perform a chunkverify for the given object ignoring the job schedule. An exception is thrown if another job is already running.
 
 
